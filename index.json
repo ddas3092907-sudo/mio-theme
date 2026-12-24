@@ -3,6 +3,32 @@
   "name": "My Plugin Repository",
   "description": "Example plugin repository from the Valenced plugin template.",
   "plugins": {
+    "a25.mio-navy": {
+      "name": "Mio Navy",
+      "description": "Haimiya Mio theme with navy bars.",
+      "author": "A25",
+      "channels": {
+        "latest": "1.0.1"
+      },
+      "versions": {
+        "1.0.1": {
+          "url": "https://ddas3092907-sudo.github.io/mio-theme/pool/a25.mio-navy@1.0.1.zip",
+          "sha256": "0605eb8f05b439a20f7e7537d3f0e8bb29c642c3f202bf6ddfdda029f6cf3a66",
+          "size": 1299,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
     "com.example.always-errors": {
       "name": "Always Errors",
       "description": "A plugin that always throws errors.",
