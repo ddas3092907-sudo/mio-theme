@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "a25.mio-navy",
+  "name": "Mio Navy",
+  "description": "Haimiya Mio theme with navy bars.",
+  "author": "A25",
+  "version": "1.0.1",
+  "dependencies": {
+    "valenced.api": { "version": ">=1 <2" },
+    "valenced.api.themes": { "version": ">=1 <2" },
+    "discord": { "version": "*" }
+  },
+  "dist": { "script": "index.js" }
+}
