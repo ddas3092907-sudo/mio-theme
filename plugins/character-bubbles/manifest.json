@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "a25.character-bubbles",
+  "name": "Character Bubbles",
+  "description": "A bubble color for every person. Based on rainXposed and PlaceholderXposed (OSL-3.0).",
+  "author": "A25",
+  "version": "1.0.0",
+  "dependencies": {
+    "valenced.api": { "version": ">=1 <2" },
+    "discord": { "version": "*" }
+  },
+  "dist": {
+    "script": "index.js",
+    "android": { "path": "plugin.jar", "class": "dev.a25.characters.CharacterBubbles" }
+  }
+}
