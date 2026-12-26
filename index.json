@@ -8,13 +8,26 @@
       "description": "Rounded chat bubbles. Based on rainXposed and PlaceholderXposed (OSL-3.0).",
       "author": "A25",
       "channels": {
-        "latest": "1.0.0"
+        "latest": "2.0.0"
       },
       "versions": {
         "1.0.0": {
           "url": "https://ddas3092907-sudo.github.io/mio-theme/pool/a25.chat-bubbles@1.0.0.zip",
           "sha256": "c667f1d92478ef70b675dc3393720cfc0cb7aa1a8ad4c11536aa6e5ec40fc626",
           "size": 9265,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "2.0.0": {
+          "url": "https://ddas3092907-sudo.github.io/mio-theme/pool/a25.chat-bubbles@2.0.0.zip",
+          "sha256": "280ed359d8140d50ebe7f5ca722cbea09b37a8daa6b34d1e84c5982f107b6614",
+          "size": 13388,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
