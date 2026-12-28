@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "a25.miku-teal",
+  "name": "Miku Teal",
+  "description": "Hatsune Miku theme with teal bars.",
+  "author": "A25",
+  "version": "1.0.2",
+  "dependencies": {
+    "valenced.api": { "version": ">=1 <2" },
+    "valenced.api.themes": { "version": ">=1 <2" },
+    "discord": { "version": "*" }
+  },
+  "dist": { "script": "index.js" }
+}
