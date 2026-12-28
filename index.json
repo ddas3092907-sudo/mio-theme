@@ -98,6 +98,32 @@
         }
       }
     },
+    "a25.miku-teal": {
+      "name": "Miku Teal",
+      "description": "Hatsune Miku theme with teal bars.",
+      "author": "A25",
+      "channels": {
+        "latest": "1.0.2"
+      },
+      "versions": {
+        "1.0.2": {
+          "url": "https://ddas3092907-sudo.github.io/mio-theme/pool/a25.miku-teal@1.0.2.zip",
+          "sha256": "528dde2a9b5701c38ee95259ab28d06e3c2017a9b938bdb7149ce2069537e5f5",
+          "size": 2641,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
     "a25.mio-navy": {
       "name": "Mio Navy",
       "description": "Haimiya Mio theme with navy bars.",
